@@ -86,11 +86,6 @@ grep -o 'rootubi=[a-z0-9]*' /proc/cmdline
 > [!CAUTION]
 > Do not use the WAN port. OpenWrt switches PoE on at boot, so the WAN port can carry PoE voltage.
 
-The stock SSH server only offers legacy keys, so every `ssh` command below uses these options:
-
-```
--o HostKeyAlgorithms=+ssh-rsa -o PubkeyAcceptedAlgorithms=+ssh-rsa
-```
 
 ## Method A, step 0: stock running from the first bank
 
