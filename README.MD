@@ -271,6 +271,8 @@ The sysupgrade grows `rootfs_data` to the full partition and recreates the `poec
 
 This is the method from the original support PR ([#22809](https://github.com/openwrt/openwrt/pull/22809)).It needs a 3.3 V USB-UART adapter (115200 8N1) and a TFTP server on the PC.
 
+([UART pinout](assets/UART.png))
+
 ## B.1 Enable the serial console
 
 Console output is blocked by the U-Boot variable `EngDebugFlag`, which is `0x00` by default. With a root shell on the stock firmware:
