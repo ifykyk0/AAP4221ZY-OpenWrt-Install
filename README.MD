@@ -69,6 +69,8 @@ Method A needs the `.ubi` and the sysupgrade image. Method B needs the initramfs
 ## Method A: before you start
 
 - [ ] Root SSH on the stock firmware (`admin@192.168.1.1`).
+
+    No root access yet? See [`instructions/AAP4221ZY.md`](instructions/AAP4221ZY.md) (or the automated [`instructions/aap4221zy.py`](instructions/aap4221zy.py)) to enable SSH/root on the stock firmware first.
 - [ ] `openwrt-mediatek-filogic-airtel_aap4221zy-squashfs-factory.ubi` ([download](#download))
 - [ ] `openwrt-mediatek-filogic-airtel_aap4221zy-squashfs-sysupgrade.bin` ([download](#download))
 - [ ] The PC is connected to a **LAN** port.
