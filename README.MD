@@ -1,6 +1,7 @@
 <h1 align="center">Airtel AirFiber AAP4221ZY</h1>
 <p align="center"><b>Install OpenWrt over root SSH or over UART .</b></p>
 
+
 ## Hardware
 
 
@@ -23,6 +24,10 @@
 > [!TIP]
 > Whichever method you use, enable the serial console with `fw_setenv EngDebugFlag 0x01` before flashing. If a flash fails, the U-Boot shell over UART is the way back.
 
+> [!NOTE]
+> This is not an upstream OpenWrt build. It is built from a fork with [PR #26294](https://github.com/openwrt/openwrt/pull/26294) applied, which merges the `ubi`/`ubi2` partitions into the single 454 MiB layout this guide uses. That PR is still open and not yet merged into OpenWrt.
+
+
 ## Choose a method
 
 | | **A: root SSH** | **B: UART** |
@@ -34,7 +39,7 @@
 
 ## Download
 
-Get the images from the [latest release](../../releases/latest) of this repository, and take every file from the **same release**.
+Get the images from the [latest release](https://github.com/anishthevictorious/AAP4221ZY-OpenWrt/releases/latest) of the [AAP4221ZY-OpenWrt](https://github.com/anishthevictorious/AAP4221ZY-OpenWrt) build repo, and take every file from the **same release**.
 
 | File | Method | Used for |
 |---|---|---|
@@ -319,4 +324,3 @@ The router reboots and zloader starts OpenWrt from flash. The sysupgrade writes 
 
 > [!NOTE]
 > The initramfs kernel already sees the whole 454 MiB `ubi` partition, so the sysupgrade formats it completely. The manual `mtd erase ubi2` and `mtd erase zyubi` of method A, step 3.5 are not needed here.
-
