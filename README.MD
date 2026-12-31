@@ -39,7 +39,7 @@
 
 ## Download
 
-Get the images from the [latest release](https://github.com/ifykyk0/AAP4221ZY-OpenWrt-Install/releases/latest) of [this repository](https://github.com/ifykyk0/AAP4221ZY-OpenWrt-Install), and take every file from the **same release**.
+Get the images from the [latest release](https://github.com/ifykyk0/AAP4221ZY-OpenWrt-Install/releases/latest) of [this repository](https://github.com/ifykyk0/AAP4221ZY-OpenWrt-Install), and use only files from the **same release**.
 
 | File | Method | Used for |
 |---|---|---|
